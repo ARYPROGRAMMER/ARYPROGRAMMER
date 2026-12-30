@@ -45,15 +45,15 @@ create_impact()
 <!--START_SECTION:waka-->
 
 ```txt
-From: 22 December 2026 - To: 29 December 2026
+From: 23 December 2026 - To: 30 December 2026
 
-Total Time: 39 hrs 53 mins
+Total Time: 33 hrs 12 mins
 
-Other             41 hrs 5 mins         ████████████▓░░░░░░░░░░░░   50.74 %
-Markdown          11 hrs 47 mins        ███▓░░░░░░░░░░░░░░░░░░░░░   14.55 %
-Kotlin            9 hrs 11 mins         ███░░░░░░░░░░░░░░░░░░░░░░   11.35 %
-Text              5 hrs 7 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.33 %
-GDScript3         3 hrs 33 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.39 %
+Other             43 hrs 24 mins        ██████████████░░░░░░░░░░░   56.66 %
+Markdown          11 hrs 52 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.51 %
+GDScript3         5 hrs 52 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.67 %
+Text              5 hrs 11 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.78 %
+Python            4 hrs 3 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.29 %
 ```
 
 <!--END_SECTION:waka-->
